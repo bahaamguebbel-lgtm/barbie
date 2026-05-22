@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Barbie World - Menu</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Montserrat:wght@200;300;400;600&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+
+    <div class="hero">
+        <h1>Barbie World</h1>
+        <p class="menu-subtitle">Café &bull; Brunch &bull; Sucré &bull; Salé</p>
+    </div>
+
+    <div class="categories-container">
+        <button class="category-btn active" data-target="brunch">🥞 BRUNCH</button>
+        <button class="category-btn" data-target="sucre">🧁 SUCRÉ</button>
+        <button class="category-btn" data-target="sale">🥗 SALÉ</button>
+        <button class="category-btn" data-target="boissons">☕ BOISSONS</button>
+    </div>
+
+    <div class="menu-sections">
+        
+        <div id="brunch" class="menu-section active">
+            <h2 class="section-title">Brunch</h2>
+            <p class="section-hours">Servi tous les jours de 8h à 15h</p>
+            
+            <div class="menu-item">
+                <h3 class="item-title">🎀 Pink Pancakes</h3>
+                <p class="item-desc">Pancakes roses, crème chantilly, fraises fraîches, sirop d'érable.</p>
+                <span class="item-price">150د.ج</span>
+            </div>
+
+            <div class="menu-item">
+                <h3 class="item-title">🥑 Avocado Toast Rose</h3>
+                <p class="item-desc">Pain artisanal, avocat écrasé, œuf poché, radis.</p>
+                <span class="item-price">700د.ج</span>
+            </div>
+        </div>
+
+        <div id="sucre" class="menu-section">
+            <h2 class="section-title">Sucré</h2>
+            <p class="section-hours">Disponible toute la journée</p>
+            
+            <div class="menu-item">
+                <h3 class="item-title">🍰 Macaron Royal</h3>
+                <p class="item-desc">Grand macaron à la framboise et crème légère à la vanille.</p>
+                <span class="item-price">500د.ج</span>
+            </div>
+        </div>
+
+        <div id="sale" class="menu-section">
+            <h2 class="section-title">Salé</h2>
+            <p class="section-hours">Servi à partir de 12h</p>
+            
+            <div class="menu-item">
+                <h3 class="item-title">🥪 Club Sandwich Pink</h3>
+                <p class="item-desc">Poulet grillé, sauce maison rosée, crudités fraîches.</p>
+                <span class="item-price">190د.ج</span>
+            </div>
+        </div>
+
+        <div id="boissons" class="menu-section">
+            <h2 class="section-title">Boissons</h2>
+            <p class="section-hours">Chaude ou Glacée</p>
+            
+            <div class="menu-item">
+                <h3 class="item-title">☕ Pink Latte</h3>
+                <p class="item-desc">Café latte infusé à la betterave douce et mousse de lait dense.</p>
+                <span class="item-price">150د.ج</span>
+            </div>
+        </div>
+
+    </div>
+    <footer class="barbie-footer">
+        <h2 class="bon-appetit">Bon appétit</h2>
+        
+        <p class="footer-brand">Barbie World</p>
+        
+        <div class="footer-divider"></div>
+        
+        <div class="footer-socials">
+            <a href="https://facebook.com" target="_blank" class="social-icon" title="Facebook">
+                <i class="fab fa-facebook-f"></i>
+            </a>
+            
+            <a href="https://tiktok.com" target="_blank" class="social-icon" title="TikTok">
+                <i class="fab fa-tiktok"></i>
+            </a>
+            
+            <a href="tel:+123456789" class="social-icon" title="Téléphone">
+                <i class="fas fa-phone-alt"></i>
+            </a>
+        </div>
+        
+        <p class="footer-copyright">&copy; 2026 Barbie World. Tous droits réservés.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

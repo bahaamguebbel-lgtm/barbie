@@ -1,0 +1,234 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Montserrat', sans-serif;
+}
+
+body {
+    background-color: #fff5f8;
+    color: #333;
+}
+
+/* تصميم خلفية الهيدر بالكامل وهيكلة العناصر */
+.hero {
+    background-color: #e84393;
+    padding: 60px 20px 40px 20px; /* زيادة مساحة الحشو العلوية */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    width: 100%;
+}
+
+.hero h1 {
+    font-family: "Great Vibes", cursive;
+    font-size: 75px;
+    color: #ffffff;
+    font-weight: 400;
+    line-height: 0.9; /* تم تقليله لمنع الصندوق الافتراضي من دفع العناصر لأسفل بشكل خاطئ */
+    margin-bottom: 0;
+}
+
+/* تصميم الخط الأبيض الفاصل السحري - تم تعديله ليكون منخفضاً ومتناسقاً */
+.hero h1::after {
+    content: "";
+    display: block;
+    width: 180px;
+    height: 3px;
+    background-color: #ffffff;
+    border-radius: 10px;
+    margin: 25px auto 30px auto; /* زدنا المسافة العلوية والسفلية هنا لإنزال السطر وإبعاده تماماً */
+}
+
+.menu-subtitle {
+    color: #ffffff;
+    font-size: 16px;
+    letter-spacing: 12px;
+    text-transform: uppercase;
+    font-weight: 200;
+    padding-left: 12px;
+    margin-top: 5px;
+}
+
+/* حاوية الأزرار التفاعلية الدائرية */
+.categories-container {
+    max-width: 500px;
+    margin: 35px auto;
+    padding: 0 20px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    justify-content: center;
+}
+
+.category-btn {
+    background-color: #ffffff;
+    color: #e84393;
+    border: 2px solid #e84393;
+    padding: 12px 25px;
+    border-radius: 30px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 10px rgba(232, 67, 147, 0.05);
+}
+
+/* ستايل الزر النشط عند الضغط عليه */
+.category-btn.active {
+    background-color: #e84393;
+    color: #ffffff;
+    box-shadow: 0 5px 15px rgba(232, 67, 147, 0.3);
+}
+
+/* تنظيم قائمة عرض الأطباق */
+.menu-sections {
+    max-width: 600px;
+    margin: 0 auto 60px auto;
+    padding: 0 20px;
+}
+
+.menu-section {
+    display: none; /* إخفاء جميع القوائم افتراضياً */
+}
+
+.menu-section.active {
+    display: block; /* إظهار القائمة النشطة فقط */
+}
+
+.section-title {
+    font-family: "Great Vibes", cursive;
+    font-size: 45px;
+    color: #e84393;
+    text-align: center;
+    margin-bottom: 5px;
+}
+
+.section-hours {
+    font-size: 13px;
+    color: #888;
+    text-align: center;
+    margin-bottom: 30px;
+    letter-spacing: 0.5px;
+}
+
+/* كروت الطعام */
+.menu-item {
+    background-color: #ffffff;
+    border-radius: 20px;
+    padding: 25px;
+    margin-bottom: 20px;
+    box-shadow: 0 8px 20px rgba(232, 67, 147, 0.04);
+    border: 1px solid rgba(232, 67, 147, 0.08);
+    text-align: center;
+}
+
+.item-title {
+    color: #e84393;
+    font-size: 18px;
+    font-weight: 600;
+    margin-bottom: 8px;
+}
+
+.item-desc {
+    color: #777;
+    font-size: 14px;
+    line-height: 1.6;
+    margin-bottom: 18px;
+}
+
+.item-price {
+    background-color: #e84393;
+    color: #ffffff;
+    display: inline-block;
+    padding: 8px 22px;
+    border-radius: 20px;
+    font-weight: 600;
+    font-size: 15px;
+    box-shadow: 0 4px 12px rgba(232, 67, 147, 0.2);
+}
+/* ==================== تنسيق الخاتمة الفاخرة ==================== */
+.barbie-footer {
+    background-color: #e84393; /* لون باربي الوردي الموحد */
+    padding: 50px 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    width: 100%;
+    margin-top: 50px; /* خلق مسافة عازلة بين القوائم والخاتمة */
+    box-shadow: 0 -4px 20px rgba(232, 67, 147, 0.15);
+}
+
+/* تنسيق عبارة Bon appétit بالخط المائل الفاخر */
+.bon-appetit {
+    font-family: "Great Vibes", cursive;
+    font-size: 55px;
+    color: #ffffff;
+    font-weight: 400;
+    margin-bottom: 5px;
+}
+
+/* تنسيق اسم المقهى الفرعي */
+.footer-brand {
+    color: #ffffff;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 16px;
+    letter-spacing: 6px;
+    text-transform: uppercase;
+    font-weight: 300;
+    opacity: 0.9;
+    margin-bottom: 20px;
+}
+
+/* خط فاصل أنيق ناعم */
+.footer-divider {
+    width: 80px;
+    height: 1px;
+    background-color: rgba(255, 255, 255, 0.4);
+    margin-bottom: 25px;
+}
+
+/* حاوية أزرار التواصل */
+.footer-socials {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    margin-bottom: 25px;
+}
+
+/* تصميم الدوائر التفاعلية للأيقونات */
+.social-icon {
+    width: 45px;
+    height: 45px;
+    background-color: rgba(255, 255, 255, 0.15); /* تفتيح خلفية الأيقونة بنعومة */
+    color: #ffffff;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 18px;
+    text-decoration: none;
+    transition: all 0.3s ease;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+/* حركات تفاعلية (Hover) عند مرور الماوس فوق الأزرار */
+.social-icon:hover {
+    background-color: #ffffff;
+    color: #e84393; /* ينعكس اللون ليصبح وردياً رائعاً */
+    transform: translateY(-4px); /* تأثير ارتفاع طفيف للأعلى */
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+/* حقوق الحفظ السفلية البسيطة */
+.footer-copyright {
+    color: rgba(255, 255, 255, 0.7);
+    font-size: 12px;
+    font-weight: 300;
+    letter-spacing: 1px;
+}
